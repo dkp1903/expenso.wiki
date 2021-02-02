@@ -1,0 +1,3 @@
+Expenso is a voice powered expense tracker app, created using React, Material UI and the Speechly API. It allows you to track your income and expenses across a variety of categories and stores them in Local storage so that you can persist your data, at the same time, not be bothered with databases and auth. 
+
+The present version of the project is 1.0.0, and is an MVP under maintenance. Future releases will be announced soon.
